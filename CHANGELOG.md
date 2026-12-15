@@ -8,6 +8,8 @@ Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-15
+
 ### Added
 
 - Added the `RICHIE_OPENEDX_SYNC_ENROLLMENT_DEBOUNCE_SECONDS` setting, disabled by default, that
